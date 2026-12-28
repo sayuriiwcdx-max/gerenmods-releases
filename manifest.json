@@ -1,14 +1,12 @@
 {
-  "version": "2.2.6",
-  "date": "2026-09-20",
-  "downloadUrl": "https://github.com/sayuriiwcdx-max/gerenmods-releases/releases/download/2.2.6/TS4_GerenMods.zip",
-  "sha256": "9B0A8AD5F690CD6556793BB89EF5A51C01E792C6A0F0E0C9E429CC3EFD71E3B5",
+  "version": "3.0.0",
+  "date": "2026-12-28",
+  "downloadUrl": "https://github.com/sayuriiwcdx-max/gerenmods-releases/releases/download/3.0.0/TS4_GerenMods.zip",
+  "sha256": "792C6BA9064F0364D2B8F6FFA9834767EF2C6FAD84D26402F183AE4E5771D414",
   "required": false,
   "changelog": [
-    "Duplicados identificados pelo conteudo atual dos arquivos, com verificacao SHA-256 e correcao de resultados antigos do cache.",
-    "Conferencia das copias antes da limpeza e protecao contra sobrescrita de arquivos existentes.",
-    "Correcao do backup de mods desativados e do historico para desfazer operacoes interrompidas.",
-    "Atualizador com backup, verificacao dos arquivos e recuperacao em caso de falha.",
-    "Avisos de traducoes atualizados quando o mod base e instalado ou removido."
+    "Nova interface com filtros, favoritos e ações em lote.",
+    "Análise paralela e revisão de duplicados por conteúdo no disco.",
+    "Backups verificados, recuperação de cache e restauração de quarentena."
   ]
 }
